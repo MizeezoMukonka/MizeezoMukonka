@@ -18,6 +18,7 @@ Python · Java · JavaScript · React · Node.js · FastAPI · PostgreSQL · MyS
 - Artificial Intelligence & Machine Learning
 - Mobile Application Development
 - UI/UX Design
+- Web Development 
 
 **Building technology. Solving problems. Creating impact.**
 
