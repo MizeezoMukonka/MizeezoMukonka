@@ -8,7 +8,7 @@ I'm passionate about building practical software solutions that address real-wor
 
 ### Currently Building
 - **[SpendSmart](https://spendsmart-zeta-taupe.vercel.app/)** – A personal finance and expense-tracking platform designed for Zambia.
-- **[FarmLink](https://farmlink-zambia-lake.vercel.app/)** – A digital agricultural marketplace focused on connecting farmers with buyers and improving market access.
+- **[FarmLink](https://farmlink-zambia-lake.vercel.app/)** – A digital agricultural marketplace focused on connecting farmers with buyers and improving market access...
 
 ### Technologies & Tools
 Python · Java · JavaScript · React · Node.js · FastAPI · PostgreSQL · MySQL · Git · GitHub
