@@ -14,11 +14,13 @@ I'm passionate about building practical software solutions that address real-wor
 Python · Java · JavaScript · React · Node.js · FastAPI · PostgreSQL · MySQL · Git · GitHub
 
 ### Areas of Interest
-- Full-Stack Software Development
-- Artificial Intelligence & Machine Learning
-- Mobile Application Development
-- UI/UX Design
-- Web Development 
+1. Software Engineering
+2. Full-Stack Development
+3. Artificial Intelligence & Machine Learning
+4. Web Application Development
+5. Mobile Application Development
+6. Cybersecurity
+7. UI/UX Design
 
 **Building technology. Solving problems. Creating impact.**
 
