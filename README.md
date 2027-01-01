@@ -6,7 +6,7 @@ I'm a fourth-year BSc. Computer Science student at the University of Zambia (UNZ
 
 I'm passionate about building practical software solutions that address real-world problems, particularly in finance, agriculture and technology.
 
-### Currently Building
+### Projects
 - **[SpendSmart](https://spendsmart-zeta-taupe.vercel.app/)** – A personal finance and expense-tracking platform designed for Zambia.
 - **[FarmLink](https://farmlink-zambia-lake.vercel.app/)** – A digital agricultural marketplace focused on connecting farmers with buyers and improving market access.
 
