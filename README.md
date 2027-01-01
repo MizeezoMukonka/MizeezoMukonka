@@ -9,6 +9,11 @@ I'm passionate about building practical software solutions that address real-wor
 ### Projects
 - **[SpendSmart](https://spendsmart-zeta-taupe.vercel.app/)** – A personal finance and expense-tracking platform designed for Zambia.
 - **[FarmLink](https://farmlink-zambia-lake.vercel.app/)** – A digital agricultural marketplace focused on connecting farmers with buyers and improving market access.
+- **Chilimba** – A Zambian group contribution and collective purchasing platform focused on transparency, accountability and secure fund management.
+- **AI Proctor** – An AI-powered examination monitoring system that uses computer vision to flag potentially suspicious behaviour.
+- **AirBoard** – A virtual whiteboard that uses hand gestures for interactive writing and drawing.
+- **SyntaxSavvy Technologies** – A business website showcasing web development and digital solutions.
+- **Principled Academy** – A school website prototype designed to improve online visibility and access to school information.
 
 ### Technologies & Tools
 Python · Java · JavaScript · React · Node.js · FastAPI · PostgreSQL · MySQL · Git · GitHub
