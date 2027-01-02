@@ -2,7 +2,7 @@
 
 **Software Engineer | Full-Stack Developer | AI & Machine Learning | Cybersecurity | Web & Mobile Application Development | Founder, SyntaxSavvy Technologies**
 
-I'm a fourth-year BSc. Computer Science student at the University of Zambia (UNZA), specializing in Software Engineering.
+I'm a fourth-year BSc. Computer Science student at the University of Zambia (UNZA), specializing in Software Engineering..
 
 I'm passionate about building practical software solutions that address real-world problems, particularly in finance, agriculture and technology.
 
